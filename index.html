@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast Video Ad Competitor Audit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Podcast Video Ad Competitor Audit</h1>
+            <p class="subtitle">Exploring how platforms handle advertising for podcast videos</p>
+        </div>
+    </header>
+
+    <nav class="topic-nav">
+        <div class="container">
+            <button class="topic-btn active" data-topic="overview">Overview</button>
+            <button class="topic-btn" data-topic="placement">Ad Placement</button>
+            <button class="topic-btn" data-topic="formats">Ad Formats</button>
+            <button class="topic-btn" data-topic="frequency">Frequency</button>
+            <button class="topic-btn" data-topic="ux">User Experience</button>
+            <button class="topic-btn" data-topic="compare">Compare</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="topic-section active">
+            <div class="intro-card">
+                <h2>About This Audit</h2>
+                <p>This audit analyzes video ad placements, rules, formats, and frequency across major platforms to inform NYT's podcast video ad strategy. Most platforms allow sponsor-read sponsorships as long as they follow platform terms and ad disclosure rules.</p>
+                
+                <div class="key-insights">
+                    <h3>Key Findings</h3>
+                    <ul>
+                        <li><strong>Long-form video:</strong> Over 8-10 minutes (Google, Spotify rules)</li>
+                        <li><strong>Short-form video:</strong> Under 8-10 minutes</li>
+                        <li>No mid-roll ads for short-form videos</li>
+                        <li>No special rules found specifically for podcast videos</li>
+                    </ul>
+                </div>
+
+                <div class="nyt-current">
+                    <h3>NYT Current State</h3>
+                    <div class="two-col">
+                        <div>
+                            <h4>Onsite (NYT platforms)</h4>
+                            <ul>
+                                <li>No host-read ads</li>
+                                <li>Pre-roll, mid-roll, and post-roll ads for audio podcasts via RSS using dynamic ad insertion</li>
+                                <li>No monetization for video podcasts</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Offsite</h4>
+                            <ul>
+                                <li>NYT podcast videos only uploaded to YouTube</li>
+                                <li>Automatically monetized by YouTube's service</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="platforms-grid">
+                <div class="platform-card" data-platform="youtube">
+                    <div class="platform-header">
+                        <h3>YouTube</h3>
+                        <span class="tag">Most Robust</span>
+                    </div>
+                    <p class="platform-summary">Offers the most comprehensive ad experience with multiple formats, manual and automatic placements, and TrueView model balancing viewers, creators, and advertisers.</p>
+                    <button class="learn-more" data-platform="youtube">Explore YouTube →</button>
+                </div>
+
+                <div class="platform-card" data-platform="spotify">
+                    <div class="platform-header">
+                        <h3>Spotify</h3>
+                        <span class="tag">Premium Feel</span>
+                    </div>
+                    <p class="platform-summary">More premium and native video ad experience with Video Takeover format. Focuses on podcast video monetization through Partner Program.</p>
+                    <button class="learn-more" data-platform="spotify">Explore Spotify →</button>
+                </div>
+
+                <div class="platform-card" data-platform="apple">
+                    <div class="platform-header">
+                        <h3>Apple News</h3>
+                        <span class="tag">Pre-Roll Only</span>
+                    </div>
+                    <p class="platform-summary">Simple approach with only pre-roll ads (5-30s), dynamically placed through Apple News Format.</p>
+                    <button class="learn-more" data-platform="apple">Explore Apple →</button>
+                </div>
+
+                <div class="platform-card" data-platform="tiktok">
+                    <div class="platform-header">
+                        <h3>TikTok</h3>
+                        <span class="tag">No In-Stream</span>
+                    </div>
+                    <p class="platform-summary">No in-stream ads. Ads appear around/between content with diverse monetization options including ad plays, live gifts, and brand partnerships.</p>
+                    <button class="learn-more" data-platform="tiktok">Explore TikTok →</button>
+                </div>
+
+                <div class="platform-card" data-platform="substack">
+                    <div class="platform-header">
+                        <h3>Substack</h3>
+                        <span class="tag">No Ads</span>
+                    </div>
+                    <p class="platform-summary">No advertising platform. Podcasts have baked-in host-read sponsorships only.</p>
+                    <button class="learn-more" data-platform="substack">Explore Substack →</button>
+                </div>
+
+                <div class="platform-card" data-platform="iab">
+                    <div class="platform-header">
+                        <h3>IAB Standards</h3>
+                        <span class="tag">Guidelines</span>
+                    </div>
+                    <p class="platform-summary">Industry standards for video advertising. Pre-roll ads intended for click-to-play, not autoplay videos.</p>
+                    <button class="learn-more" data-platform="iab">View Standards →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Placement Section -->
+        <section id="placement" class="topic-section">
+            <h2>Ad Placement Rules & Patterns</h2>
+            <p class="section-intro">Most video ads are dynamically placed to maximize ad performance and balance user experiences.</p>
+
+            <div class="comparison-table">
+                <div class="table-header">
+                    <div class="col-platform">Platform</div>
+                    <div class="col-content">Pre-Roll</div>
+                    <div class="col-content">Mid-Roll</div>
+                    <div class="col-content">Post-Roll</div>
+                    <div class="col-content">Placement Method</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="col-platform"><strong>YouTube</strong></div>
+                    <div class="col-content"><span class="check">✓</span> Any length</div>
+                    <div class="col-content"><span class="check">✓</span> Videos > 8 min</div>
+                    <div class="col-content"><span class="check">✓</span> Any length</div>
+                    <div class="col-content">Manual, Automated, or Both</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="col-platform"><strong>Spotify</strong></div>
+                    <div class="col-content"><span class="check">✓</span> Supported</div>
+                    <div class="col-content"><span class="check">✓</span> Videos ≥ 20 min</div>
+                    <div class="col-content"><span class="check">✓</span> Supported</div>
+                    <div class="col-content">SAI (Streaming Ad Insertion)</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="col-platform"><strong>Apple News</strong></div>
+                    <div class="col-content"><span class="check">✓</span> Only format</div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content">Apple News Format (Dynamic)</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="col-platform"><strong>TikTok</strong></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content">Dynamic (Around content)</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="col-platform"><strong>Substack</strong></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content"><span class="cross">✗</span></div>
+                    <div class="col-content">No ad platform</div>
+                </div>
+            </div>
+
+            <div class="detail-cards">
+                <div class="detail-card">
+                    <h3>YouTube Placement Details</h3>
+                    <ul>
+                        <li><strong>Pre & Post-roll:</strong> Work on any video length with no minimum threshold</li>
+                        <li><strong>Mid-roll:</strong> Only for videos longer than 8 minutes</li>
+                        <li><strong>Method:</strong> Manual slots, automated algorithmic placement (maximizing earnings, minimizing disruption), or combination</li>
+                        <li>Up to 2 ads per ad break</li>
+                        <li>Aims for natural pauses, scene changes, or content breaks</li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Spotify Placement Rules</h3>
+                    <ul>
+                        <li><strong>< 8 minutes:</strong> 1 pre-roll ad break with only 1 ad</li>
+                        <li><strong>8-20 minutes:</strong> 2 ad breaks (1 pre-roll + 1 post-roll), up to 2 ads per break</li>
+                        <li><strong>≥ 20 minutes:</strong> All breaks from 8-20 min rule + additional mid-roll breaks (Smart Ad Breaks tool)</li>
+                        <li><strong>Duration:</strong> Pre-roll and post-roll typically 15s, mid-roll can be 60s</li>
+                        <li>Automatic placement through SAI (Streaming Ad Insertion)</li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Apple News</h3>
+                    <ul>
+                        <li>Only pre-roll ads supported</li>
+                        <li>5-30 seconds duration</li>
+                        <li>Dynamically placed through Apple News Format</li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h3>IAB Standards</h3>
+                    <ul>
+                        <li>No specific guidance for video podcasts (only audio podcasts)</li>
+                        <li>Pre-roll video ads intended for click-to-play content (user actively requested)</li>
+                        <li>Generally not served for autoplay videos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Formats Section -->
+        <section id="formats" class="topic-section">
+            <h2>Video Ad Formats</h2>
+            <p class="section-intro">Different platforms offer varying ad format options to balance user experience with monetization.</p>
+
+            <div class="formats-grid">
+                <div class="format-platform">
+                    <h3>YouTube</h3>
+                    <div class="format-list">
+                        <div class="format-item">
+                            <div class="format-name">Skippable</div>
+                            <div class="format-details">3 minutes or less; can be skipped after 5s</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Non-skippable</div>
+                            <div class="format-details">15-30 seconds</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Bumper ads</div>
+                            <div class="format-details">6 seconds; non-skippable</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Back-to-back</div>
+                            <div class="format-details">2 consecutive ads; only for videos > 5 min</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="format-platform">
+                    <h3>Spotify</h3>
+                    <div class="format-list">
+                        <div class="format-item">
+                            <div class="format-name">Video Takeover (In-Stream)</div>
+                            <div class="format-details">Between content, not within; full-screen; up to 60s</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Opt-In Video (In-Feed)</div>
+                            <div class="format-details">Sound-off video in Now Playing View while music plays</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Canvas Video (Audio ads)</div>
+                            <div class="format-details">Looping sound-off visual (3-8s) with audio ads</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Skippability</div>
+                            <div class="format-details">Most non-skippable, but 30-min ad-free benefit</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="format-platform">
+                    <h3>Apple News</h3>
+                    <div class="format-list">
+                        <div class="format-item">
+                            <div class="format-name">Pre-roll only</div>
+                            <div class="format-details">5-30 seconds</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="format-platform">
+                    <h3>TikTok</h3>
+                    <div class="format-list">
+                        <div class="format-item">
+                            <div class="format-name">No in-stream ads</div>
+                            <div class="format-details">Around/between content only</div>
+                        </div>
+                        <div class="format-item">
+                            <div class="format-name">Available formats</div>
+                            <div class="format-details">In-feed ads, TopView, Brand takeover, Top feed, Carousel ads</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="format-platform">
+                    <h3>Substack</h3>
+                    <div class="format-list">
+                        <div class="format-item">
+                            <div class="format-name">No advertising platform</div>
+                            <div class="format-details">Host-read sponsorships only</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequency Section -->
+        <section id="frequency" class="topic-section">
+            <h2>Ad Frequency</h2>
+            <p class="section-intro">Since most platforms place ads dynamically, there's no definite frequency, but here are general patterns and caps.</p>
+
+            <div class="frequency-grid">
+                <div class="frequency-card">
+                    <h3>YouTube</h3>
+                    <div class="freq-item">
+                        <span class="freq-label">Pre & Post-roll:</span>
+                        <span class="freq-value">Always on</span>
+                    </div>
+                    <div class="freq-item">
+                        <span class="freq-label">Mid-roll:</span>
+                        <span class="freq-value">No specific number rules; aims for natural pauses/breaks</span>
+                    </div>
+                    <div class="freq-item">
+                        <span class="freq-label">Per break:</span>
+                        <span class="freq-value">Up to 2 ads</span>
+                    </div>
+                </div>
+
+                <div class="frequency-card">
+                    <h3>Spotify</h3>
+                    <div class="freq-item">
+                        <span class="freq-label">Per break:</span>
+                        <span class="freq-value">Up to 2 ads</span>
+                    </div>
+                    <div class="freq-item">
+                        <span class="freq-label">Frequency caps:</span>
+                        <span class="freq-value">
+                            Max 5 impressions/day<br>
+                            Max 35 impressions/week<br>
+                            Max 50 impressions/month<br>
+                            (per listener)
+                        </span>
+                    </div>
+                </div>
+
+                <div class="frequency-card">
+                    <h3>TikTok</h3>
+                    <div class="freq-item">
+                        <span class="freq-label">Frequency:</span>
+                        <span class="freq-value">An ad every 4-8 videos</span>
+                    </div>
+                </div>
+
+                <div class="frequency-card">
+                    <h3>Apple News</h3>
+                    <div class="freq-item">
+                        <span class="freq-label">Frequency caps:</span>
+                        <span class="freq-value">
+                            Max 20 ad views per user during chosen period (hourly, daily, or weekly)
+                        </span>
+                    </div>
+                </div>
+
+                <div class="frequency-card">
+                    <h3>Substack</h3>
+                    <div class="freq-item">
+                        <span class="freq-label">Status:</span>
+                        <span class="freq-value">No advertising platform</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- User Experience Section -->
+        <section id="ux" class="topic-section">
+            <h2>User Experience</h2>
+            <p class="section-intro">How ads appear and impact the user journey on each platform.</p>
+
+            <div class="ux-grid">
+                <div class="ux-card">
+                    <h3>YouTube</h3>
+                    <div class="ux-rating">
+                        <span class="rating-label">Experience:</span>
+                        <span class="rating-badge robust">Most Robust</span>
+                    </div>
+                    <p>Offers the most comprehensive ad experience with ads at every stage: selecting content, during video, and post-video, using both in-stream and non-in-stream formats.</p>
+                    <div class="ux-pros-cons">
+                        <div class="ux-pro">✓ Clearly labeled ads</div>
+                        <div class="ux-pro">✓ Relatively easy to navigate</div>
+                        <div class="ux-con">⚠ Can feel overwhelming at times</div>
+                    </div>
+                    <div class="ux-quality">
+                        <strong>Quality Controls:</strong>
+                        <ul>
+                            <li>Mid-roll quality feedback support</li>
+                            <li>TrueView model balancing viewers, creators, and advertisers</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ux-card">
+                    <h3>Spotify</h3>
+                    <div class="ux-rating">
+                        <span class="rating-label">Experience:</span>
+                        <span class="rating-badge premium">Premium & Native</span>
+                    </div>
+                    <p>More premium and native video ad experience. Video ads like Video Takeover are delivered at content transitions or within the app interface.</p>
+                    <div class="ux-pros-cons">
+                        <div class="ux-pro">✓ Less disruptive</div>
+                        <div class="ux-pro">✓ More user-friendly approach</div>
+                        <div class="ux-pro">✓ Not traditional in-stream interruptions</div>
+                    </div>
+                    <div class="ux-quality">
+                        <strong>Quality Controls:</strong>
+                        <ul>
+                            <li>Frequency caps: Max 5/day, 35/week, 50/month per listener</li>
+                            <li>30-minute ad-free benefit after viewing ads</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ux-card">
+                    <h3>TikTok</h3>
+                    <div class="ux-rating">
+                        <span class="rating-label">Experience:</span>
+                        <span class="rating-badge minimal">No In-Video Ads</span>
+                    </div>
+                    <p>Lacks within-video ad formats. All ads appear around or between content, maintaining the flow of short-form video consumption.</p>
+                    <div class="ux-pros-cons">
+                        <div class="ux-pro">✓ Uninterrupted video experience</div>
+                        <div class="ux-pro">✓ Native-feeling ad placements</div>
+                    </div>
+                </div>
+
+                <div class="ux-card">
+                    <h3>Apple News</h3>
+                    <div class="ux-rating">
+                        <span class="rating-label">Experience:</span>
+                        <span class="rating-badge simple">Simple Pre-Roll</span>
+                    </div>
+                    <p>User experience is poorly documented in available sources. Only uses pre-roll format (5-30s).</p>
+                    <div class="ux-quality">
+                        <strong>Quality Controls:</strong>
+                        <ul>
+                            <li>Frequency caps: Max 20 views per user (hourly/daily/weekly)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ux-card">
+                    <h3>Substack</h3>
+                    <div class="ux-rating">
+                        <span class="rating-label">Experience:</span>
+                        <span class="rating-badge none">No Ad Platform</span>
+                    </div>
+                    <p>No advertising experience. Content creators use baked-in host-read sponsorships only.</p>
+                    <div class="ux-pros-cons">
+                        <div class="ux-pro">✓ No interruptions</div>
+                        <div class="ux-pro">✓ Creator-controlled monetization</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compare Section -->
+        <section id="compare" class="topic-section">
+            <h2>Platform Comparison</h2>
+            <p class="section-intro">Select platforms to compare side-by-side</p>
+
+            <div class="compare-selector">
+                <label><input type="checkbox" value="youtube" checked> YouTube</label>
+                <label><input type="checkbox" value="spotify" checked> Spotify</label>
+                <label><input type="checkbox" value="apple"> Apple News</label>
+                <label><input type="checkbox" value="tiktok"> TikTok</label>
+                <label><input type="checkbox" value="substack"> Substack</label>
+            </div>
+
+            <div class="compare-grid">
+                <div class="compare-row header">
+                    <div class="compare-label">Feature</div>
+                    <div class="compare-col youtube active">YouTube</div>
+                    <div class="compare-col spotify active">Spotify</div>
+                    <div class="compare-col apple">Apple News</div>
+                    <div class="compare-col tiktok">TikTok</div>
+                    <div class="compare-col substack">Substack</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Pre-Roll</div>
+                    <div class="compare-col youtube active">✓ Any length</div>
+                    <div class="compare-col spotify active">✓ All videos</div>
+                    <div class="compare-col apple">✓ Only format</div>
+                    <div class="compare-col tiktok">✗</div>
+                    <div class="compare-col substack">✗</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Mid-Roll</div>
+                    <div class="compare-col youtube active">✓ Videos > 8 min</div>
+                    <div class="compare-col spotify active">✓ Videos ≥ 20 min</div>
+                    <div class="compare-col apple">✗</div>
+                    <div class="compare-col tiktok">✗</div>
+                    <div class="compare-col substack">✗</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Post-Roll</div>
+                    <div class="compare-col youtube active">✓ Any length</div>
+                    <div class="compare-col spotify active">✓ All videos</div>
+                    <div class="compare-col apple">✗</div>
+                    <div class="compare-col tiktok">✗</div>
+                    <div class="compare-col substack">✗</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Skippable Ads</div>
+                    <div class="compare-col youtube active">✓ After 5s</div>
+                    <div class="compare-col spotify active">Mostly no</div>
+                    <div class="compare-col apple">—</div>
+                    <div class="compare-col tiktok">N/A</div>
+                    <div class="compare-col substack">N/A</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Placement</div>
+                    <div class="compare-col youtube active">Manual/Auto/Both</div>
+                    <div class="compare-col spotify active">SAI (Auto)</div>
+                    <div class="compare-col apple">Dynamic</div>
+                    <div class="compare-col tiktok">Dynamic</div>
+                    <div class="compare-col substack">—</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Frequency Cap</div>
+                    <div class="compare-col youtube active">2 ads/break</div>
+                    <div class="compare-col spotify active">5/day, 35/week, 50/month</div>
+                    <div class="compare-col apple">20/period</div>
+                    <div class="compare-col tiktok">Every 4-8 videos</div>
+                    <div class="compare-col substack">—</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">Ad Strategy</div>
+                    <div class="compare-col youtube active">TrueView: Balance all parties</div>
+                    <div class="compare-col spotify active">Partner Program dual revenue</div>
+                    <div class="compare-col apple">—</div>
+                    <div class="compare-col tiktok">Diverse monetization</div>
+                    <div class="compare-col substack">Creator-controlled</div>
+                </div>
+
+                <div class="compare-row">
+                    <div class="compare-label">UX Quality</div>
+                    <div class="compare-col youtube active">Robust, can be overwhelming</div>
+                    <div class="compare-col spotify active">Premium, less disruptive</div>
+                    <div class="compare-col apple">Simple, minimal</div>
+                    <div class="compare-col tiktok">No interruptions</div>
+                    <div class="compare-col substack">No ads</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appendix -->
+        <section class="appendix">
+            <h2>Appendix</h2>
+            
+            <div class="appendix-grid">
+                <div class="appendix-card">
+                    <h3>Platform Ad Strategies</h3>
+                    <div class="strategy-item">
+                        <h4>YouTube</h4>
+                        <p>Balancing between viewers, creators, and advertisers using the TrueView model (launched 2010). Viewers control what they watch through skippable formats, creators maximize earnings through intelligent placements, and advertisers only pay for engaged audiences.</p>
+                    </div>
+                    <div class="strategy-item">
+                        <h4>Spotify</h4>
+                        <p>Centering on podcast video monetization through its Partner Program, offering creators dual revenue: ad revenue (from free users) and premium video engagement revenue.</p>
+                    </div>
+                    <div class="strategy-item">
+                        <h4>TikTok</h4>
+                        <p>Offering diverse monetization options including ad plays, live gifts, shop affiliates, and brand partnerships.</p>
+                    </div>
+                </div>
+
+                <div class="appendix-card">
+                    <h3>Key Technologies</h3>
+                    <div class="tech-item">
+                        <h4>DAI (Dynamic Ad Insertion)</h4>
+                        <p>Technology in podcast advertising that allows ads to be inserted into audio podcasts at specific times, locations, and targeted to audiences in real time or on demand, rather than being permanently embedded in the audio file.</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>RSS</h4>
+                        <p>Core technology that automatically delivers podcast audio and video episodes to different platforms (Apple Podcasts, Spotify, YouTube) as soon as new content is published.</p>
+                    </div>
+                </div>
+
+                <div class="appendix-card">
+                    <h3>Important Notes</h3>
+                    <div class="note-item">
+                        <h4>Click-to-Play vs Autoplay</h4>
+                        <p>Pre-roll video ads are generally not served for autoplay videos on platforms like YouTube, Spotify, and Apple News. IAB specifies that pre-roll video ads are intended to run when a user has actively requested content.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Created by Lindsey Liang • Last edited: Oct 14, 2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
